@@ -109,3 +109,4 @@ footer .social {
 .social img { width: 25px; margin: 0; }
 .social a[aria-label="note"] img { width: 42px; filter: invert(1); mix-blend-mode: screen; }
 .social a[aria-label="YouTube"] img { width: 31px; }
+#story article p { text-wrap: balance; }
